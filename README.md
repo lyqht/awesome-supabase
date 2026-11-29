@@ -77,6 +77,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Supabase DataFlows SMS Hook](https://github.com/dataflows-au/supabase-sms-hook) - Send phone OTP verification via DataFlows SMS API. Australian alternative to Twilio for Supabase Auth.
 - [Pharos AI](https://github.com/Juliusolsson05/pharos-ai) - Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive maps, OSINT feeds, and AI-powered briefs.
 - [Reylo](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with types inferred from the Supabase database, and run them through postgres.js or pg.
+- [Supalock](https://github.com/hermes-lekkas/supalock) - Local-first, zero-dependency Supabase security scanner and multi-agent skill bundle with 128 curated vulnerability patterns and 76 static checks covering RLS, Storage, Auth, Edge Functions, and leaked secrets.
 
 ## Online Courses
 
