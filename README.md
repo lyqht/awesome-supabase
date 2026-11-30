@@ -69,6 +69,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [MadeWithSupabase](https://www.madewithsupabase.com/) - App to explore projects made with Supabase. Users can find by specific Supabase functionality used or via user-given tags, and also find projects submitted in specific calendar months.
 - [Octokit-lite](https://github.com/lyqht/Octokit-lite) - App to perform common use case GitHub operations on multiple repositories efficiently. Uses Supabase Auth and DB.
 - [Generate Supabase Database Types GitHub Action](https://github.com/lyqht/generate-supabase-db-types-github-action) - GitHub action to generate types based on your Supabase database.
+- [Supabase RLS Monitor](https://github.com/cekuu35/supabase-rls-monitor) - Scan your schema for RLS misconfigurations such as anon-readable tables and exposed service-role keys, and get the exact fix SQL for each finding.
 - [Supabase Cache Helpers](https://github.com/psteinroe/supabase-cache-helpers) - Collection of framework specific Cache utilities for working with Supabase.
 - [PostgreSQL WebAssembly by Snaplet and Supabase](https://supabase.com/blog/postgres-wasm) - Tool to run PostgreSQL in the browser.
 - [Bemi for Supabase JS](https://github.com/BemiHQ/bemi-supabase-js) - Open-source platform for automatic data change tracking.
