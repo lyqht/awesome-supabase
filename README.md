@@ -102,6 +102,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Set up a monorepo with Supabase and Turborepo](https://philipp.steinroetter.com/posts/supabase-turborepo) - Talks about how a codebase is migrated to a turborepo-powered pnpm monorepo that ships 3 Next.js apps, a Preact widget, a React Native app and two Fastify servers out of a single repository, all speaking to the same Supabase instance.
 - [How to Implement RBAC (Role-Based Access Control) in Supabase](https://www.permit.io/blog/how-to-implement-rbac-in-supabase) - Learn how to implement Role-Based Access Control (RBAC) authorization into a Supabase application with Permit.io.
 - [Integrate Clerk with Supabase](https://clerk.com/docs/guides/development/integrations/databases/supabase) - Official guide for using Clerk as the auth provider for Supabase, including RLS policies.
+- [Offerwall Postback With Supabase Edge Functions](https://moonetix.com/academy/integrations/offerwall-postback-supabase) - Sign offerwall links in an Edge Function and credit postbacks once inside a PostgreSQL function that only service_role can run, with Row Level Security keeping wallets read-only.
 
 ## Other interesting articles
 
