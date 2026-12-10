@@ -65,6 +65,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 
 ## Integration Guides
 
+- [Test Supabase OAuth Sign-In With Mockatoo](https://mockatoo.globalunderdog.com/docs/supabase) - Guide to running `signInWithOAuth` with Google, Microsoft and Apple in E2E tests and CI, using Mockatoo's free mock providers as Supabase custom OIDC providers on the local stack.
 - [How to Implement RBAC (Role-Based Access Control) in Supabase](https://www.permit.io/blog/how-to-implement-rbac-in-supabase) - Learn how to implement Role-Based Access Control (RBAC) authorization into a Supabase application with Permit.io.
 - [Integrate Clerk with Supabase](https://clerk.com/docs/guides/development/integrations/databases/supabase) - Official guide for using Clerk as the auth provider for Supabase, including RLS policies.
 
