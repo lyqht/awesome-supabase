@@ -67,6 +67,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 
 - [How to Implement RBAC (Role-Based Access Control) in Supabase](https://www.permit.io/blog/how-to-implement-rbac-in-supabase) - Learn how to implement Role-Based Access Control (RBAC) authorization into a Supabase application with Permit.io.
 - [Integrate Clerk with Supabase](https://clerk.com/docs/guides/development/integrations/databases/supabase) - Official guide for using Clerk as the auth provider for Supabase, including RLS policies.
+- [Supabase Log Drain and Edge Functions Logging With LogBrew](https://docs.logbrew.co/guides/supabase) - Official guide for sending Supabase logs to LogBrew through an OpenTelemetry log drain and capturing Edge Functions errors with the JavaScript SDK.
 
 ## Other interesting articles
 
