@@ -58,6 +58,8 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 
 ## Community Tools
 
+- [RLSGuard](https://github.com/rullyx1140/rlsguard) - Static Supabase Row Level Security scanner (web, MCP server, GitHub Action, VS Code) for pasted SQL and RLS policy code. Flags missing RLS, permissive policies, and exposed tables with no credentials and no database connection. Free scanner at https://rlsguard.pages.dev
+
 - [Supabase Cache Helpers](https://github.com/psteinroe/supabase-cache-helpers) - Collection of framework specific Cache utilities for working with Supabase.
 - [Supabase automated self host](https://github.com/singh-inder/supabase-automated-self-host) - Self-host Supabase with Caddy and Authelia. Just run ONE script.
 - [Edge Worker](https://pgflow.dev) - Open-source serverless task queue worker that runs on Supabase Edge Functions (Background Tasks) and Supabase Queues. It simplifies consuming the queues and adds useful features like concurrency control, retries, and observability.
