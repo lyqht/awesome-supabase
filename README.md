@@ -62,6 +62,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Supabase automated self host](https://github.com/singh-inder/supabase-automated-self-host) - Self-host Supabase with Caddy and Authelia. Just run ONE script.
 - [Edge Worker](https://pgflow.dev) - Open-source serverless task queue worker that runs on Supabase Edge Functions (Background Tasks) and Supabase Queues. It simplifies consuming the queues and adds useful features like concurrency control, retries, and observability.
 - [Reylo](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with types inferred from the Supabase database, and run them through postgres.js or pg.
+- [Supabase Postgres RLS Linter MCP](https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp) - Open-source MIT MCP server & CLI linting PostgreSQL/Supabase `.sql` migrations for missing Row Level Security, `USING (true)` leaks, unindexed `auth.uid()` initPlan bottlenecks, and lock-heavy DDL offline.
 
 ## Integration Guides
 
