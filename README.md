@@ -67,6 +67,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 
 - [How to Implement RBAC (Role-Based Access Control) in Supabase](https://www.permit.io/blog/how-to-implement-rbac-in-supabase) - Learn how to implement Role-Based Access Control (RBAC) authorization into a Supabase application with Permit.io.
 - [Integrate Clerk with Supabase](https://clerk.com/docs/guides/development/integrations/databases/supabase) - Official guide for using Clerk as the auth provider for Supabase, including RLS policies.
+- [Supabase Database Webhooks as Phone Notifications](https://beepo.dev/integrations/supabase) - Turn inserted or updated rows into push notifications and cards with Beepo, secured with an X-Webhook-Secret header.
 
 ## Other interesting articles
 
