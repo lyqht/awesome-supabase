@@ -34,6 +34,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Next.js, Slack Clone](https://github.com/supabase/supabase/tree/master/examples/slack-clone/nextjs-slack-clone) - ![realtime](https://img.shields.io/badge/-realtime-orange)
 - [Svelte, Todo list](https://github.com/supabase/supabase/tree/master/examples/todo-list/sveltejs-todo-list) - ![database](https://img.shields.io/badge/-database-9cf)
 - [Flutter, Stripe Payments](https://github.com/supabase-community/flutter-stripe-payments-with-supabase-functions) - ![edge functions](https://img.shields.io/badge/-edge%20functions-darkgreen)
+- [supabase-miso](https://github.com/haskell-miso/supabase-miso) - ![auth](https://img.shields.io/badge/-auth-informational) ![database](https://img.shields.io/badge/-database-9cf) ![realtime](https://img.shields.io/badge/-realtime-orange) ![storage](https://img.shields.io/badge/-storage-blueviolet) ![edge functions](https://img.shields.io/badge/-edge%20functions-darkgreen)
 
 ## Community Starters
 
