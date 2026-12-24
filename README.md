@@ -43,6 +43,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [SupaSocial](https://github.com/koji0701/supabase-react-social-media-starter/tree/main) - React social media starter with auth, friend requests, profile pics, and example app (profile, friends, signin, leaderboard, and more pages).
 - [Extro](https://github.com/turbostarter/extro) - Open source browser extension starter kit.
 - [Hikari](https://github.com/coremvp/Hikari) - Open source Next.js starter with Supabase Auth, Stripe subscriptions, docs and blog.
+- [FluxNative D2C](https://fluxnative.app/d2c) - Store kit with a website, admin and native Expo iOS/Android app that runs on your own Supabase project, source included.
 
 ## Data Migration Tools
 
