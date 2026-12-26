@@ -62,7 +62,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Supabase automated self host](https://github.com/singh-inder/supabase-automated-self-host) - Self-host Supabase with Caddy and Authelia. Just run ONE script.
 - [Edge Worker](https://pgflow.dev) - Open-source serverless task queue worker that runs on Supabase Edge Functions (Background Tasks) and Supabase Queues. It simplifies consuming the queues and adds useful features like concurrency control, retries, and observability.
 - [Reylo](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with types inferred from the Supabase database, and run them through postgres.js or pg.
-
+- [Supabase RLS Security Auditor](https://apify.com/hadj_studio/supabase-rls-security-auditor) - Automated PostgreSQL Row Level Security (RLS) policy & exposed anon-key auditor available as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
 ## Integration Guides
 
 - [How to Implement RBAC (Role-Based Access Control) in Supabase](https://www.permit.io/blog/how-to-implement-rbac-in-supabase) - Learn how to implement Role-Based Access Control (RBAC) authorization into a Supabase application with Permit.io.
