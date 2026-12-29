@@ -74,6 +74,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Migrating from Firebase to Supabase: Lessons Learned](https://emergence-engineering.com/blog/firestore-supabase-migration) - A detailed walkthrough of the migration workflow in terms of the various aspects of the BaaS, and their differences in terms of realtime subscriptions and data types.
 - [Supabase's Oct 30 Grants Change: What Breaks, and the Fix That Leaks](https://shipsealed.com/rls/supabase-october-30-grants-change/) - Why new tables return 42501 after Oct 30, the bulk GRANT that exposes RLS-off tables, and the migration pattern that works.
 - [Self-Hosted Supabase in Production](https://github.com/shsunmoonlee/self-hosted-supabase) - Handbook for running self-hosted Supabase after install, covering backups, upgrades, hardening and monitoring, with read-only check scripts.
+- [Supabase RLS Labs](https://github.com/manra399/supabase-rls-labs) - Runnable Docker labs that reproduce common Row Level Security, Storage and Realtime errors, show what the usual quick fixes expose, and test a safer one.
 
 ## Archived
 
