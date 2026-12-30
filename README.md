@@ -67,6 +67,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 
 - [How to Implement RBAC (Role-Based Access Control) in Supabase](https://www.permit.io/blog/how-to-implement-rbac-in-supabase) - Learn how to implement Role-Based Access Control (RBAC) authorization into a Supabase application with Permit.io.
 - [Integrate Clerk with Supabase](https://clerk.com/docs/guides/development/integrations/databases/supabase) - Official guide for using Clerk as the auth provider for Supabase, including RLS policies.
+- [Stop Bad Emails at Supabase Sign-up](https://email-validation.org/docs/guides/supabase/) - Set up a Before User Created Auth hook with an Edge Function to check addresses before user creation, including configurable refusals, sandbox tests, and failure handling.
 
 ## Other interesting articles
 
