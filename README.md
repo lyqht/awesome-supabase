@@ -74,6 +74,7 @@ The following starters supports the `@supabase/supabase-js` v2 library.
 - [Migrating from Firebase to Supabase: Lessons Learned](https://emergence-engineering.com/blog/firestore-supabase-migration) - A detailed walkthrough of the migration workflow in terms of the various aspects of the BaaS, and their differences in terms of realtime subscriptions and data types.
 - [Supabase's Oct 30 Grants Change: What Breaks, and the Fix That Leaks](https://shipsealed.com/rls/supabase-october-30-grants-change/) - Why new tables return 42501 after Oct 30, the bulk GRANT that exposes RLS-off tables, and the migration pattern that works.
 - [Self-Hosted Supabase in Production](https://github.com/shsunmoonlee/self-hosted-supabase) - Handbook for running self-hosted Supabase after install, covering backups, upgrades, hardening and monitoring, with read-only check scripts.
+- [I Moved a Lovable Cloud App to My Own Supabase. 3 Things Would Have Broken the Restore](https://dev.to/kushoevskiv/i-moved-a-lovable-cloud-app-to-my-own-supabase-3-things-would-have-broken-the-restore-2bgj) - Migrating a Lovable Cloud export to a self-owned Supabase project with pg_restore, covering role grants, trigger order and verification checks.
 
 ## Archived
 
