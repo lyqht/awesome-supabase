@@ -1,0 +1,40 @@
+name: triage-prs
+
+on:
+  pull_request_target:
+    types: [opened, edited, synchronize, ready_for_review]
+    branches: [main]
+  schedule:
+    - cron: "17 1 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only report what would happen
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: triage-prs-${{ github.event.pull_request.number || 'all' }}
+
+jobs:
+  triage:
+    if: github.repository == 'lyqht/awesome-supabase'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+      - run: node .github/scripts/triage-prs.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          SINCE: "2027-01-01"

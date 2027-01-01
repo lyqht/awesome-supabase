@@ -40,4 +40,13 @@ To add something to the list, create a PR that adheres to the following guidelin
   - Open-source project repository link.
   - Testimonial links from users (not the creator) on X/LinkedIn/Reddit (or similar).
 
+### After you open the PR
+
+An automatic check looks at each new suggestion before the maintainer does:
+
+- It closes a PR that breaks a clear rule, such as a tool with no testimonial links or a starter with no public repository. A comment lists the reasons.
+- If the checklist is missing or unfinished, it asks you to complete it within 7 days. After that, a weekly check closes the PR.
+- To reopen a PR that it closed, edit the description. It reopens by itself once the points are met. If the fix is in the files, push it to the same branch first, then edit the description.
+- If you think it got something wrong, leave a comment on the PR.
+
 Thank you for your suggestions!
