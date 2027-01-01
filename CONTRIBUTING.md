@@ -19,6 +19,11 @@ To add something to the list, create a PR that adheres to the following guidelin
 - Community Tools / DX Tools submissions must include a link to the open-source project repository.
 - Community Tools / DX Tools submissions must include testimonial links from real users (X/LinkedIn/Reddit, etc.) who are not the project creator. There needs to be users advocating for the use of your project; otherwise, it does not make sense why it should be on the awesome list.
 - Community Tools / DX Tools submissions that are not open-source will be closed.
+- Community Starters and Data Migration Tools submissions must link to a public repository that holds the full source code. They should be built around Supabase and already have users other than the creator.
+- Projects must have been updated in the last 6 months.
+- Articles and guides must be mainly about building with Supabase, match its current version, and add something that the Supabase docs and this list do not cover yet.
+- Articles and guides that need an account with the author's own product, or that lead into a paid product, audit or agency, will be closed. Integration Guides are for products that the community already uses widely.
+- Add one entry per pull request.
 - For items, use the following format: `[resource](link) - Description.`
 - Use [title-casing](http://titlecapitalization.com) (AP style).
 - New categories, or improvements to the existing categorization are welcome.
